@@ -1,0 +1,6 @@
+casting a variable with '&' to be a reference does not work
+will need to test if arrays are passed in as a reference
+confirmed: arrays are passed in as a reference
+
+need xmarkerheading
+	modify to create my own
